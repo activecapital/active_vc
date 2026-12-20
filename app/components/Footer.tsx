@@ -24,7 +24,7 @@ const Footer = () => {
       ${scrollFadeInStyles}
       `}>
       <div>&copy; {new Date().getFullYear()} ACTIVE VENTURE PARTNERS, LLC.</div>
-      <div>San Francisco | San Antonio | Austin | New York</div>
+      <div>SAN FRANCISCO | SAN ANTONIO | AUSTIN | NEW YORK</div>
     </div>
   </div>)
 }
